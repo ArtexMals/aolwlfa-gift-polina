@@ -20,10 +20,10 @@ window.cardContent = {
 
   memoriesTitle: "То, что хочется помнить",
   collage: [
-    { src: "./media/sky.webp", alt: "Сумерки над тихой водой" },
-    { src: "./media/flowers.webp", alt: "Вечерние полевые цветы" },
-    { src: "./media/window.webp", alt: "Тёплый свет за дождливым окном" },
-    { src: "./media/coffee.webp", alt: "Две чашки на столе" },
+    { src: "./media/photos/photo-01.webp", alt: "Поцелуй в отражении" },
+    { src: "./media/photos/photo-04.webp", alt: "Улыбаемся в камеру" },
+    { src: "./media/photos/photo-08.webp", alt: "Селфи плечом к плечу" },
+    { src: "./media/photos/photo-06.webp", alt: "Селфи в тёплом свете" },
   ],
   letterTitle: "Для Полюшки",
   letterParagraphs: [
@@ -32,12 +32,12 @@ window.cardContent = {
   ],
   seriesTitle: "Из маленьких радостей",
   series: [
-    { src: "./media/moon.webp", alt: "Луна над горами", caption: "Долгий вечер", doodle: "✧" },
-    { src: "./media/coffee.webp", alt: "Две чашки на столе", caption: "Кофе на двоих", doodle: "♡" },
-    { src: "./media/flowers.webp", alt: "Цветы в сумерках", caption: "Просто так", doodle: "✦" },
-    { src: "./media/window.webp", alt: "Окно в тёплом свете", caption: "Когда за окном дождь" },
-    { src: "./media/sky.webp", alt: "Закат над водой", caption: "До самого заката" },
-    { src: "./media/poster.webp", alt: "Вечернее море", caption: "Ещё один вечер" },
+    { src: "./media/photos/photo-03.webp", alt: "Вместе смешно щуримся", caption: "Синхронно", doodle: "✧" },
+    { src: "./media/photos/photo-02.webp", alt: "Обнимаемся перед круглым зеркалом", caption: "В отражении", doodle: "♡" },
+    { src: "./media/photos/photo-07.webp", alt: "Селфи снизу, жест победы и улыбка", caption: "Поймали момент", doodle: "✦" },
+    { src: "./media/photos/photo-05.webp", alt: "Дурачимся перед зеркалом", caption: "Дурачимся" },
+    { src: "./media/photos/photo-09.webp", alt: "Поля смеётся на совместном селфи", caption: "Этот смех" },
+    { src: "./media/photos/photo-10.webp", alt: "Портрет Поли в полумраке", caption: "Тихий вечер" },
   ],
 
   playlistTitle: "Любимая моя, я рядом",
