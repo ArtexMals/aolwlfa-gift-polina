@@ -44,5 +44,5 @@ window.cardContent = {
     url: "https://music.yandex.ru/playlists/b6236bfb-32fa-0513-af0c-b25ec4afa291",
     cover: "./media/playlist.webp",
   },
-  closing: "дорожу тобой, замечательная моя.",
+  closing: "Дорожу тобой, замечательная моя.",
 };
