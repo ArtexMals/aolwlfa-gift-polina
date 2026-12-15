@@ -173,7 +173,6 @@ function startIntro() {
   const drawn = drawingStarts + drawFor;
   const dive = drawn + 1050;
   const end = dive + 890;
-  const zoomScale = Math.hypot(innerWidth, innerHeight) / heart.getBoundingClientRect().width * 2.5;
   let start;
 
   function render(now) {
@@ -190,7 +189,13 @@ function startIntro() {
     point.style.opacity = progress < 1 ? 1 : 0;
 
     const pulse = .07 * beat(time, drawn + 390, 330) + .045 * beat(time, drawn + 750, 300);
-    heart.style.transform = `scale(${1 + pulse + zoom * zoomScale})`;
+    let scale = 1 + pulse;
+    if (zoom > 0) {
+      // The heart contains a centered 12×12 square within its 40×40 viewBox.
+      const finalScale = Math.max(intro.clientWidth, intro.clientHeight) * 40 / (12 * heart.clientWidth) * 1.12;
+      scale += zoom * (finalScale - 1);
+    }
+    heart.style.transform = `scale(${scale})`;
     heartFill.style.opacity = ease((time - dive + 50) / 520);
     if (time >= end) {
       finishIntro();
