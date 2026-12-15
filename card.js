@@ -32,7 +32,9 @@ function addPrints(target, photos) {
     const print = template.content.cloneNode(true);
     setImage(print.querySelector("img"), photo);
     print.querySelector("figcaption").textContent = photo.caption || "";
-    print.querySelector(".scribble").textContent = photo.doodle || "";
+    const doodle = print.querySelector(".scribble");
+    if (photo.doodle === "♡") doodle.classList.add("round-heart", "outline");
+    else doodle.textContent = photo.doodle || "";
     target.append(print);
   }
 }
