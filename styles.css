@@ -344,6 +344,13 @@ h1[tabindex="-1"]:focus { outline: none; }
   .playlist { gap: 20px; }
 }
 @media (max-width: 659px) {
+  .big-photo {
+    --collage-stagger: clamp(29px, 9vw, 46px);
+    width: calc(100% + 16px);
+    margin-inline: -8px;
+    padding-bottom: var(--collage-stagger);
+  }
+  .big-photo img:nth-child(even) { transform: translateY(var(--collage-stagger)); }
   .series .print:nth-child(odd):last-child:not(:first-child) {
     grid-column: 1 / -1;
     width: calc((100% - clamp(13px, 2vw, 32px)) / 2);
