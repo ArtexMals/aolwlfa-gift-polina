@@ -166,9 +166,51 @@
             <h2 id="memories-title" data-copy="memoriesTitle"></h2>
           </div>
           <div class="big-photo" id="collage"></div>
-          <div class="pair-section">
-            <blockquote data-copy="pairQuote"></blockquote>
-          </div>
+          <section class="letter-section" aria-labelledby="letter-section-title">
+            <header class="letter-intro">
+              <h3 id="letter-section-title">Я написал тебе письмо</h3>
+              <p>Прочитаешь?</p>
+            </header>
+            <div class="envelope-slot"><div class="envelope-folding">
+              <button type="button" class="envelope" id="open-letter" aria-label="Открыть письмо" aria-controls="letter-paper" aria-expanded="false">
+                <span class="envelope-insert" aria-hidden="true"></span>
+                <svg class="envelope-pocket" viewBox="0 0 420 252" preserveAspectRatio="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="pocket-paper" x2=".28" y2="1">
+                      <stop stop-color="#fffdf8"/>
+                      <stop offset=".58" stop-color="#f8f1e7"/>
+                      <stop offset="1" stop-color="#efe4d7"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M1 43 Q3 35 14 43 L179 150 Q210 171 241 150 L406 43 Q417 35 419 43 V241 Q419 251 409 251 H11 Q1 251 1 241Z" fill="url(#pocket-paper)" stroke="#d7c6b6"/>
+                  <path d="M9 238 L166 155 M411 238 L254 155" fill="none" stroke="#ded0bf"/>
+                  <path d="M10 241 L165 159 M410 241 L255 159" fill="none" stroke="#fffcf5" stroke-opacity=".8"/>
+                </svg>
+                <svg class="envelope-fold envelope-top" viewBox="0 0 420 161" preserveAspectRatio="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="flap-paper" x2=".2" y2="1">
+                      <stop stop-color="#fffdf9"/>
+                      <stop offset="1" stop-color="#f2e8dc"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M1 14 Q1 1 14 1 H406 Q419 1 419 14 C418 29 402 40 388 49 L245 148 Q210 171 175 148 L32 49 C18 40 2 29 1 14Z" fill="url(#flap-paper)" stroke="#ddcdbd"/>
+                  <path d="M13 21 Q20 35 39 48 L178 146 Q210 166 242 146 L381 48 Q400 35 407 21" fill="none" stroke="#ffffff" stroke-opacity=".66"/>
+                </svg>
+                <span class="envelope-seal" aria-hidden="true"><span class="round-heart"></span></span>
+              </button>
+            </div></div>
+            <div class="letter-slot" id="letter-slot" inert><div class="letter-folding">
+              <article id="letter-paper" class="letter-paper" aria-labelledby="letter-title">
+                <header class="letter-heading">
+                  <h3 id="letter-title" data-copy="letterTitle"></h3>
+                  <button type="button" class="letter-close" id="close-letter" aria-label="Сложить письмо" title="Сложить письмо">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 8-4 4 4 4m-4-4h10a4 4 0 0 0 0-8"/></svg>
+                  </button>
+                </header>
+                <div id="letter-paragraphs"></div>
+              </article>
+            </div></div>
+          </section>
           <div class="series-section">
             <h3 data-copy="seriesTitle"></h3>
             <div class="series" id="series"></div>

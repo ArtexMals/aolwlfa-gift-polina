@@ -227,6 +227,32 @@ byId("intro-skip").addEventListener("click", finishIntro);
 motion.addEventListener("change", (event) => {
   if (event.matches && !intro.hidden && !intro.inert) finishIntro();
 });
+const envelope = byId("open-letter");
+const letterSlot = byId("letter-slot");
+const closeLetter = byId("close-letter");
+let letterFocusTimer;
+
+for (const text of content.letterParagraphs) {
+  const paragraph = document.createElement("p");
+  paragraph.textContent = text;
+  byId("letter-paragraphs").append(paragraph);
+}
+function toggleLetter(open) {
+  clearTimeout(letterFocusTimer);
+  envelope.closest(".letter-section").classList.toggle("is-open", open);
+  envelope.setAttribute("aria-expanded", String(open));
+  envelope.tabIndex = open ? -1 : 0;
+  letterSlot.inert = !open;
+  letterFocusTimer = window.setTimeout(() => {
+    if (document.activeElement === envelope || document.activeElement === document.body) {
+      (open ? closeLetter : envelope).focus({ preventScroll: true });
+    }
+  }, motion.matches ? 0 : open ? 1120 : 680);
+}
+
+envelope.addEventListener("click", () => toggleLetter(envelope.getAttribute("aria-expanded") !== "true"));
+closeLetter.addEventListener("click", () => toggleLetter(false));
+
 // Включаем вход после подключения обработчиков и данных.
 clearCodeMessage();
 code.disabled = false;

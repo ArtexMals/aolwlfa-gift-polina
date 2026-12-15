@@ -25,7 +25,11 @@ window.cardContent = {
     { src: "./media/window.webp", alt: "Тёплый свет за дождливым окном" },
     { src: "./media/coffee.webp", alt: "Две чашки на столе" },
   ],
-  pairQuote: "Киса, с тобой даже тишина становится уютной.",
+  letterTitle: "Для Полюшки",
+  letterParagraphs: [
+    "Киса, с тобой даже тишина становится уютной.",
+    "Здесь будет моё письмо тебе.",
+  ],
   seriesTitle: "Из маленьких радостей",
   series: [
     { src: "./media/moon.webp", alt: "Луна над горами", caption: "Долгий вечер", doodle: "✧" },
@@ -42,5 +46,5 @@ window.cardContent = {
     url: "https://music.yandex.ru/playlists/b6236bfb-32fa-0513-af0c-b25ec4afa291",
     cover: "./media/playlist.webp",
   },
-  closing: "Люблю тебя, Солнышко.",
+  closing: "Люблю тебя, замечательная моя",
 };
