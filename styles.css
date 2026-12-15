@@ -348,11 +348,19 @@ h1[tabindex="-1"]:focus { outline: none; }
   padding: 23px 0 30px;
   border-top: 1px solid var(--rule);
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 12px;
 }
-.footer-tag { color: var(--lilac); font-size: 13px; white-space: nowrap; }
+.footer-meta {
+  display: flex;
+  margin-inline-start: auto;
+  gap: 12px;
+  color: var(--lilac);
+  font: 16px/1.2 Pattaya, var(--serif);
+  white-space: nowrap;
+}
 .footer p { font: italic clamp(17px, 2.5vw, 23px)/1.15 var(--serif); }
 
 @media (max-width: 400px) {
@@ -534,6 +542,7 @@ h1[tabindex="-1"]:focus { outline: none; }
 }
 .letter-close:hover { background: #763c5812; }
 .letter-close svg { width: 21px; height: 21px; }
+.letter-date { display: block; margin-top: 4px; color: #763c58; font: 16px/1.3 var(--serif); }
 .letter-paper p { font: clamp(17px, 2.4vw, 20px)/1.65 var(--serif); white-space: pre-wrap; }
 .letter-paper p + p { margin-top: 1em; }
 @media (prefers-reduced-motion: reduce) {

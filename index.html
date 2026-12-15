@@ -20,7 +20,7 @@
   <meta name="twitter:description" content="Маленькая открытка на два месяца вместе. Для Полины.">
   <meta name="twitter:image" content="https://artexmals.github.io/aolwlfa-gift-polina/media/preview.jpg">
   <link rel="icon" href="./media/heart.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=0.1.10">
+  <link rel="stylesheet" href="./styles.css?v=0.1.11">
   <script defer src="./content.js"></script>
   <script defer src="./card.js?v=0.1.10"></script>
 </head>
@@ -199,7 +199,10 @@
             <div class="letter-slot" id="letter-slot" inert><div class="letter-folding">
               <article id="letter-paper" class="letter-paper" aria-labelledby="letter-title">
                 <header class="letter-heading">
-                  <h3 id="letter-title" data-copy="letterTitle"></h3>
+                  <div>
+                    <h3 id="letter-title" data-copy="letterTitle"></h3>
+                    <time class="letter-date" datetime="2026-12-18">18.12.2026</time>
+                  </div>
                   <button type="button" class="letter-close" id="close-letter" aria-label="Сложить письмо" title="Сложить письмо">
                     <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 8-4 4 4 4m-4-4h10a4 4 0 0 0 0-8"/></svg>
                   </button>
@@ -233,7 +236,10 @@
       </div>
       <footer class="footer">
         <p data-copy="closing"></p>
-        <span class="footer-tag">#AoLwLfA</span>
+        <div class="footer-meta">
+          <time datetime="2026-12-18">18.12.2026</time>
+          <span>#AoLwLfA</span>
+        </div>
       </footer>
     </article>
   </main>
