@@ -31,11 +31,12 @@ window.cardContent = {
     { src: "./media/flowers.webp", alt: "Цветы в сумерках", caption: "Просто так", doodle: "✦" },
   ],
 
+  songLine: "«Я всегда буду рядом»",
+  songCredit: "BUSHIDO ZHO — «Где бы я ни был»",
   playlistTitle: "Наш плейлист",
-  playlistCaption: "Песни, которые хочется слушать вместе.",
   playlistMissing: "Ссылка на наш плейлист появится здесь.",
   playlist: {
-    url: "", // Вставь полную ссылку, скопированную в Яндекс Музыке
+    url: "https://music.yandex.ru/playlists/b6236bfb-32fa-0513-af0c-b25ec4afa291",
     cover: "./media/playlist.webp",
   },
   closing: "Люблю тебя, Полина.",

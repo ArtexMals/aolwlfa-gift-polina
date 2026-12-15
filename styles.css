@@ -1,3 +1,9 @@
+@font-face {
+  font-family: Pattaya;
+  src: url("./fonts/Pattaya-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
 :root {
   color-scheme: dark;
   --night: #140f21;
@@ -263,6 +269,19 @@ blockquote { border-left: 1px solid var(--rose); padding-left: 22px; color: var(
 .scribble { position: absolute; top: -.47em; right: -.16em; font: 40px/1 var(--serif); color: var(--rose); text-shadow: 0 1px 5px #140f21ae; }
 .scribble:empty { display: none; }
 
+.song-note {
+  margin-top: clamp(12px, 2.4vw, 24px);
+  font: italic clamp(24px, 4vw, 46px)/1.16 var(--serif);
+}
+.song-note a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--lilac);
+  font: 13px/1.45 var(--sans);
+  text-underline-offset: .24em;
+}
+
 .playlist {
   display: grid;
   align-items: start;
@@ -277,6 +296,7 @@ blockquote { border-left: 1px solid var(--rose); padding-left: 22px; color: var(
 .record-art img { height: 100%; object-fit: cover; }
 .playlist-copy > p { margin-top: 12px; }
 .music-button { color: var(--night); background: var(--rose); margin-top: 22px; }
+.song-note + .music-button { margin-top: 9px; }
 .music-button:disabled { background: #b8a0f227; color: var(--milk); cursor: default; opacity: .83; }
 .playlist-copy .playlist-note { font-size: .85rem; }
 .footer {
@@ -319,4 +339,10 @@ blockquote { border-left: 1px solid var(--rose); padding-left: 22px; color: var(
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; scroll-behavior: auto !important; }
   .button:active, .play:active { transform: none; }
+}
+
+.gate-copy h1, .dedication, .pair-section blockquote, .song-note, .footer p {
+  font-family: Pattaya, var(--serif);
+  font-style: normal;
+  letter-spacing: normal;
 }
