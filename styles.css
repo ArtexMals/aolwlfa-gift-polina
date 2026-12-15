@@ -344,6 +344,8 @@ h1[tabindex="-1"]:focus { outline: none; }
   .playlist { gap: 20px; }
 }
 @media (max-width: 659px) {
+  .playlist { justify-items: center; }
+  .playlist-copy { text-align: center; }
   .big-photo {
     --collage-stagger: clamp(29px, 9vw, 46px);
     width: calc(100% + 16px);
