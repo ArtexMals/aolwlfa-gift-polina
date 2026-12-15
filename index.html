@@ -28,13 +28,13 @@
   <main>
     <section class="gate" id="gate" aria-labelledby="gate-title">
       <header class="topline">
-        <span class="signature"><span class="fourpoint" aria-hidden="true">✦</span><span data-copy="to">Для Полины</span></span>
+        <span class="signature"><span class="fourpoint" aria-hidden="true">✦</span><span data-copy="to">Для Полинки</span></span>
         <span class="anniversary" data-copy="anniversary">Два месяца вместе</span>
       </header>
       <div class="gate-layout">
         <div class="gate-copy">
           <h1 id="gate-title" data-copy="greeting" tabindex="-1">С нашим днём</h1>
-          <p class="dedication" data-copy="dedication">Очень тебя люблю</p>
+          <p class="dedication" data-copy="dedication">Люблю тебя так же сильно, как и в день первый</p>
           <form id="gate-form" novalidate>
             <label for="code">Введите пароль</label>
             <div class="input-row">
@@ -99,9 +99,12 @@
     </section>
 
     <article class="card" id="card" hidden>
+      <div class="card-sparks" aria-hidden="true">
+        <span>✧</span><span>♡</span><span>✦</span><span>♥</span><span>✧</span><span>♡</span>
+      </div>
       <header class="topline opened-topline">
-        <span class="signature"><span class="fourpoint" aria-hidden="true">✦</span><span data-copy="to"></span></span>
-        <span class="anniversary" data-copy="anniversary"></span>
+        <span class="signature"><span class="header-heart" aria-hidden="true">♡</span><span data-copy="toInside"></span></span>
+        <span class="anniversary" data-copy="anniversaryInside"></span>
       </header>
       <div class="pages">
         <section class="video-section" aria-labelledby="card-title">
@@ -125,12 +128,8 @@
           <div class="chapter-heading">
             <h2 id="memories-title" data-copy="memoriesTitle"></h2>
           </div>
-          <figure class="big-photo">
-            <img id="large-photo" alt="" loading="lazy" decoding="async">
-            <figcaption data-copy="largeCaption"></figcaption>
-          </figure>
+          <div class="big-photo" id="collage"></div>
           <div class="pair-section">
-            <div class="duet" id="duet"></div>
             <blockquote data-copy="pairQuote"></blockquote>
           </div>
           <div class="series-section">
@@ -140,15 +139,12 @@
         </section>
 
         <section class="playlist" aria-labelledby="playlist-title">
+          <div class="music-sparks" aria-hidden="true"><span>♪</span><span>♫</span><span>♡</span></div>
           <div class="record-art">
             <img id="playlist-cover" alt="" loading="lazy" decoding="async">
           </div>
           <div class="playlist-copy">
             <h2 id="playlist-title" data-copy="playlistTitle"></h2>
-            <figure class="song-note">
-              <p data-copy="songLine"></p>
-              <figcaption><a href="https://band.link/gde_by_i_ni_byl" target="_blank" rel="noopener noreferrer" data-copy="songCredit"></a></figcaption>
-            </figure>
             <a class="button music-button" id="playlist-link" target="_blank" rel="noopener noreferrer" hidden>
               Открыть в Яндекс Музыке <span aria-hidden="true">↗</span>
             </a>
@@ -161,7 +157,6 @@
       </div>
       <footer class="footer">
         <p data-copy="closing"></p>
-        <button id="restart" class="replay" type="button">К началу <span aria-hidden="true">↑</span></button>
       </footer>
     </article>
   </main>

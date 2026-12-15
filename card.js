@@ -37,8 +37,13 @@ function addPrints(target, photos) {
   }
 }
 
-setImage(byId("large-photo"), content.largePhoto);
-addPrints(byId("duet"), content.pair);
+for (const photo of content.collage) {
+  const img = document.createElement("img");
+  img.loading = "lazy";
+  img.decoding = "async";
+  setImage(img, photo);
+  byId("collage").append(img);
+}
 addPrints(byId("series"), content.series);
 setImage(byId("playlist-cover"), { src: content.playlist.cover });
 
@@ -220,16 +225,6 @@ byId("intro-skip").addEventListener("click", finishIntro);
 motion.addEventListener("change", (event) => {
   if (event.matches && !intro.hidden && !intro.inert) finishIntro();
 });
-byId("restart").addEventListener("click", () => {
-  clearTimeout(curtainTimer);
-  intro.hidden = true;
-  card.hidden = true;
-  resetVideo();
-  gate.hidden = false;
-  window.scrollTo(0, 0);
-  byId("gate-title").focus({ preventScroll: true });
-});
-
 // Включаем вход после подключения обработчиков и данных.
 clearCodeMessage();
 code.disabled = false;
