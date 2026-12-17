@@ -360,8 +360,25 @@ h1[tabindex="-1"]:focus { outline: none; }
   border-color: #b8a0f26c;
   box-shadow: inset 0 1px 0 #fff2f720, 0 18px 48px #160d292e;
 }
-.record-art { max-width: 276px; aspect-ratio: 1; width: 100%; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.record-art { position: relative; max-width: 276px; aspect-ratio: 1; width: 100%; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
 .record-art img { height: 100%; object-fit: cover; }
+#playlist-disc { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  #playlist-disc {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    mask-image: radial-gradient(circle closest-side, #000 88%, transparent 98%);
+    animation: record-turn 1s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes record-turn {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(90deg); }
+}
 .playlist-copy > p { margin-top: 12px; }
 .music-button { color: var(--night); background: var(--rose); margin-top: 22px; }
 .music-button:disabled { background: #b8a0f227; color: var(--milk); cursor: default; opacity: .83; }

@@ -48,6 +48,7 @@ for (const photo of content.collage) {
 }
 addPrints(byId("series"), content.series);
 setImage(byId("playlist-cover"), { src: content.playlist.cover });
+setImage(byId("playlist-disc"), { src: content.playlist.cover });
 
 const playlistLink = byId("playlist-link");
 try {
