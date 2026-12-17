@@ -1,6 +1,6 @@
 // Тексты и материалы открытки. Файлы положи в media/ и укажи пути вида "./media/имя.jpg".
 window.cardContent = {
-  code: "18 12",
+  code: "2181",
   toInside: "Для любимой Полюшки",
   anniversaryInside: "Два месяца с тобой",
   greeting: "С нашим днём",
