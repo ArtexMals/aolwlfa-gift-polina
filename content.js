@@ -1,6 +1,6 @@
 // Тексты и материалы открытки. Файлы положи в media/ и укажи пути вида "./media/имя.jpg".
 window.cardContent = {
-  code: "18",
+  code: "18 12",
   toInside: "Для любимой Полюшки",
   anniversaryInside: "Два месяца с тобой",
   greeting: "С нашим днём",
@@ -39,6 +39,7 @@ window.cardContent = {
   ],
 
   playlistTitle: "Любимая моя, я рядом",
+  playlistDescription: "Я собрал песни, в которых слышу то, что чувствую к тебе.",
   playlistMissing: "Ссылка на наш плейлист появится здесь.",
   playlist: {
     url: "https://music.yandex.ru/playlists/b6236bfb-32fa-0513-af0c-b25ec4afa291",

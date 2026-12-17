@@ -113,7 +113,7 @@ h1[tabindex="-1"]:focus { outline: none; }
 .gate-date { display: block; margin-top: 8px; color: var(--muted); font: clamp(19px, 4vw, 25px)/1.2 var(--serif); letter-spacing: .08em; }
 .dedication { max-width: 22ch; text-wrap: balance; margin-top: 16px; color: var(--lilac); font: italic clamp(21px, 5vw, 29px)/1.2 var(--serif); }
 #gate-form { max-width: 380px; margin-top: 32px; }
-#gate-form label { display: block; margin-bottom: 9px; color: var(--muted); font-size: 14px; }
+#gate-form label { display: block; margin-bottom: 9px; color: var(--muted); font: clamp(19px, 4vw, 23px)/1.2 Pattaya, var(--serif); }
 .input-row { display: grid; grid-template-columns: minmax(64px, 1fr) auto; gap: 10px; }
 #code {
   min-width: 0;
@@ -380,6 +380,11 @@ h1[tabindex="-1"]:focus { outline: none; }
   to { transform: rotate(90deg); }
 }
 .playlist-copy > p { margin-top: 12px; }
+.playlist-description {
+  max-width: 36ch;
+  font: italic clamp(17px, 2vw, 21px)/1.45 var(--serif);
+  text-wrap: balance;
+}
 .music-button { color: var(--night); background: var(--rose); margin-top: 22px; }
 .music-button:disabled { background: #b8a0f227; color: var(--milk); cursor: default; opacity: .83; }
 .playlist-copy .playlist-note { font-size: .85rem; }
@@ -410,6 +415,7 @@ h1[tabindex="-1"]:focus { outline: none; }
 @media (max-width: 659px) {
   .playlist { justify-items: center; }
   .playlist-copy { text-align: center; }
+  .playlist-description { margin-inline: auto; }
   .big-photo {
     --collage-stagger: clamp(29px, 9vw, 46px);
     width: calc(100% + 16px);

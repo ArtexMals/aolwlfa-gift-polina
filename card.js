@@ -215,8 +215,8 @@ function clearCodeMessage() {
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
-  const entry = code.value.trim();
-  if (entry !== content.code) {
+  const entry = code.value.replace(/\s/g, "");
+  if (entry !== content.code.replace(/\s/g, "")) {
     codeMessage.textContent = entry ? "Почти. Попробуй ещё раз." : "Введи наш пароль.";
     code.setAttribute("aria-invalid", "true");
     code.focus();
