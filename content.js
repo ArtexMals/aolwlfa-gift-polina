@@ -9,8 +9,8 @@ window.cardContent = {
   videoTitle: "Наши два месяца",
   videoCaption: "Поля, здесь немного нашего счастья — чтобы прожить его ещё раз.",
   video: {
-    src: "", // Например "./media/our-video.mp4"
-    poster: "./media/poster.webp",
+    src: "./media/our-video.mp4",
+    poster: "./media/our-video-poster.jpg",
     missing: "Здесь будет наше видео",
     missingOnPlay: "Наше видео ещё в монтаже.",
     error: "Видео не открылось. Попробуй ещё раз.",

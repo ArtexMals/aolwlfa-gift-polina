@@ -266,8 +266,9 @@ h1[tabindex="-1"]:focus { outline: none; }
 .video-stage {
   position: relative;
   isolation: isolate;
-  aspect-ratio: 16/9;
-  min-height: 190px;
+  width: min(100%, 440px);
+  margin-inline: auto;
+  aspect-ratio: 900 / 1218;
   overflow: hidden;
   border: 1px solid var(--rule);
   border-radius: 18px;
